@@ -1,27 +1,18 @@
 # Keymap
 
-A combo-infused keymap for various QMK & ZMK boards, including: OLKB Planck v6, Boardsource Equals 48, Corne-ish Zen 3x5, and Ferris Sweep
+One four-layer Colemak DHm layout for the [Corne-ish Zen](./zen/corneish_zen.keymap), [Ferris Sweep](./sweep/cradio.keymap), [OLKB Planck v6](./planck/keymap.c) and [Boardsource Equals 48](./equals/keymap.c).
 
 ![Corne-ish Zen with Base, Navigation, Numpad and System layers. Gold symbols sit between the two keys that trigger them.](./keymap.png)
 
 Download [keymap.json](./keymap.json) and open it in [Keyboard Layout Editor](https://www.keyboard-layout-editor.com/) to edit the four-layer diagram. The [original three-layer layout](https://www.keyboard-layout-editor.com/#/gists/39d751b9dc2e97a37b8e29fe4aa87cc5) is still available for reference.
 
-## Features
+## Shared controls
 
-The keymap has the following benefits:
+The diagram shows the 36-key Zen. All four boards use the same 30 typing positions. On Planck and Equals, skip the two middle lighting columns when reading the diagram.
 
-- 36 key optimized (34 on [Sweep](./sweep/cradio.keymap))
-- Colemak DHm base layer
-- Convenient combos for symbols
-- Home-row modifiers on both hands
-- Macros for quickly taking a screenshot/viewing clipboard history (Alfred)
-- Useful CAPSWORD instead of useless CAPSLOCK
-
-## Corne-ish Zen controls
-
-- Hold a home-row modifier or a layer thumb key for 200 ms to use its lower legend. The top and bottom rows have no hold actions.
-- All 28 symbol combos work only on the base layer.
-- The Voice thumb key sends Right Control on the base layer. Bind it to push-to-talk in your dictation app. Hold Space for NAV and press the same thumb key for forward Delete.
+- Hold a home-row modifier or a layer thumb key for 200 ms to use its lower legend. The top and bottom letter rows have no hold actions on Base.
+- All 28 symbol combos work only on Base. Press both keys within 40 ms.
+- Bind Right Control to push-to-talk in your dictation app. On Zen, Planck and Equals, the Voice thumb sends Right Control on Base and forward Delete on NAV and NUM.
 - Hold Space for NAV. Use Q, W, F, P or B for ⌘1–5, and comma or period for volume down or up. Add Option and Shift for finer volume adjustments on macOS.
 - Hold Backspace for NUM. Use the left hand to navigate and edit while entering numbers with the right. The left Enter key lets you submit without moving your right thumb.
 
@@ -41,7 +32,13 @@ Clear  Bri−  Bri+  Mute   Reset     -     F1   F2   F3   F12
 
 Hold Space and Backspace in either order for SYS. Press X or C to lower or raise display brightness, or D to toggle audio mute. Tapping the second thumb still sends its usual character. Release either thumb to return to the other layer.
 
-On SYS, press Q, W, F, P or B to select Bluetooth profile 1–5. Keep both thumbs down and hold Z for two seconds to forget the selected profile's pairing, or V for two seconds to reset the keyboard. Releasing a thumb or the action key early cancels the action.
+## Board differences
+
+- **Sweep** has four thumbs. Double-tap Tab for Escape or Enter for forward Delete. Hold Enter for voice. Allow about 370 ms before speaking because the 170 ms double-tap window comes before the 200 ms hold. NUM + B also sends forward Delete.
+- **Zen and Sweep** use SYS + Q, W, F, P or B to select Bluetooth profiles 1–5. Hold Z on SYS for two seconds to forget the selected profile's pairing.
+- **Planck and Equals** leave those five profile keys blank. Hold Z on SYS for two seconds to enter the bootloader for flashing. The center columns adjust keyboard hue, saturation and brightness on Base. The lighting toggle and mode keys stay at the bottom corners on Planck and the bottom center on Equals.
+
+On every board, hold V on SYS for two seconds to restart the keyboard. For both Z and V, keep both layer thumbs down. Releasing either thumb or the action key early cancels the action.
 
 ## Inspiration
 
