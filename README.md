@@ -2,7 +2,9 @@
 
 A combo-infused keymap for various QMK & ZMK boards, including: OLKB Planck v6, Boardsource Equals 48, Corne-ish Zen 3x5, and Ferris Sweep
 
-![A picture of a 3x5 split keymap](./keymap.png)
+![Original three-layer 3x5 split keymap](./keymap.png)
+
+The diagram shows the original layout. See [Corne-ish Zen controls](#corne-ish-zen-controls) for the four-layer Zen layout.
 
 [Link to keyboard-layout-editor](http://www.keyboard-layout-editor.com/#/gists/39d751b9dc2e97a37b8e29fe4aa87cc5)
 
@@ -16,14 +18,32 @@ The keymap has the following benefits:
 - Home-row modifiers on both hands
 - Macros for quickly taking a screenshot/viewing clipboard history (Alfred)
 - Useful CAPSWORD instead of useless CAPSLOCK
-- Only three total layers!
 
 ## Corne-ish Zen controls
 
 - Tap for the characters shown above. Hold a top-row key for 200 ms to type a digit (`Q W F P B` → `1 2 3 4 5`, `J L U Y '` → `6 7 8 9 0`). Hold `H , . /` for `← ↓ ↑ →`. Holding these keys no longer repeats the tapped character.
-- All 28 symbol combos work on the base layer. NAV has none. On NUM only the colon combo remains, on F4 + F5 (the R + S positions), for typing times.
+- All 28 symbol combos work only on the base layer.
 - The rightmost thumb key shown as Delete sends Right Control on the base layer. Bind it to push-to-talk in your dictation app. Hold Space for NAV and press the same thumb key for forward Delete.
 - Hold Space and press comma or period for volume down or up. Add Shift (A on NAV) for screen brightness down or up. Shift now selects brightness even with Option held, so these keys no longer send the macOS fine volume shortcut.
+- Hold Backspace for NUM. Use the left hand to navigate and edit while entering numbers with the right. The left Enter key lets you submit without moving your right thumb.
+
+```text
+NUM
+Home   PgDn  PgUp  End    Del       =     7    8    9    +
+Left   Down  Up    Right  Bksp      *     4    5    6    -
+Undo   ,     .     :      Enter     0     1    2    3    /
+             Esc   Space  Tab       Enter NUM  Del
+
+SYS
+BT1    BT2   BT3   BT4    BT5       -     F7   F8   F9   F10
+Shift  Ctrl  Opt   Cmd    -         -     F4   F5   F6   F11
+Clear  -     -     -      Reset     -     F1   F2   F3   F12
+             -     SYS    -         -     SYS  -
+```
+
+Hold Space and Backspace in either order for SYS. Tapping the second thumb still sends its usual character. Release either thumb to return to the other layer.
+
+On SYS, press Q, W, F, P or B to select Bluetooth profile 1–5. Keep both thumbs down and hold Z for two seconds to forget the selected profile's pairing, or V for two seconds to reset the keyboard. Releasing a thumb or the action key early cancels the action.
 
 ## Inspiration
 
