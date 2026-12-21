@@ -134,7 +134,7 @@
     compatible = "zmk,keymap";
 
     col_layer {
-      label = "COLMAK";
+      display-name = "COLMAK";
       bindings = <
         &kp Q         &kp W         &kp F         &kp P         &kp B       &kp J   &kp L         &kp U         &kp Y         &kp SQT
         &hm LSHFT A   &hm LCTRL R   &hm LALT S    &hm LGUI T    &kp G       &kp M   &hm LGUI N    &hm LALT E    &hm LCTRL I   &hm LSHFT O
@@ -144,7 +144,7 @@
     };
 
     nav_layer {
-      label = "ARROWS";
+      display-name = "ARROWS";
       bindings = <
         &kp LG(N1) &kp LG(N2) &kp LG(N3) &kp LG(N4) &kp LG(N5)     &caps_word &kp HOME   &kp PG_DN    &kp PG_UP    &kp END
         &kp LSHFT  &kp LCTRL  &kp LALT   &kp LGUI   &kp U_CLIP     &kp U_SHOT &kp LEFT   &kp DOWN     &kp UP       &kp RIGHT
@@ -154,7 +154,7 @@
     };
 
     num_layer {
-      label = "NUMPAD";
+      display-name = "NUMPAD";
       bindings = <
         &none      &none     &none     &none         &kp DEL     &kp EQUAL &kp N7 &kp N8 &kp N9 &kp PLUS
         &kp LEFT   &kp DOWN  &kp UP    &kp RIGHT     &kp BSPC    &kp ASTRK &kp N4 &kp N5 &kp N6 &kp MINUS
@@ -164,7 +164,7 @@
     };
 
     sys_layer {
-      label = "SYSTEM";
+      display-name = "SYSTEM";
       bindings = <
         &bt BT_SEL 0           &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4        &none &kp F7 &kp F8 &kp F9 &kp F10
         &kp LSHFT              &kp LCTRL    &kp LALT     &kp LGUI     &none               &none &kp F4 &kp F5 &kp F6 &kp F11
