@@ -62,20 +62,6 @@
         bindings = <&kp>, <&kp>;
       };
 
-      vol_dn: volume_down {
-        compatible = "zmk,behavior-mod-morph";
-        #binding-cells = <0>;
-        bindings = <&kp C_VOL_DN>, <&kp C_BRI_DN>;
-        mods = <(MOD_LSFT | MOD_RSFT)>;
-      };
-
-      vol_up: volume_up {
-        compatible = "zmk,behavior-mod-morph";
-        #binding-cells = <0>;
-        bindings = <&kp C_VOL_UP>, <&kp C_BRI_UP>;
-        mods = <(MOD_LSFT | MOD_RSFT)>;
-      };
-
       // Only the guard key itself may be released first. Releasing a thumb
       // during the two seconds cancels the action by forcing the no-op tap.
       guard_bt: guard_bluetooth_clear {
@@ -141,9 +127,9 @@
       col_layer {
         label = "COLMAK";
         bindings = <
-          &zen_ht N1 Q    &zen_ht N2 W    &zen_ht N3 F   &zen_ht N4 P   &zen_ht N5 B    &zen_ht N6 J &zen_ht N7 L   &zen_ht N8 U       &zen_ht N9 Y    &zen_ht N0 SQT
+          &kp Q           &kp W           &kp F          &kp P          &kp B           &kp J        &kp L          &kp U              &kp Y           &kp SQT
           &zen_ht LSHFT A &zen_ht LCTRL R &zen_ht LALT S &zen_ht LGUI T &kp G           &kp M        &zen_ht LGUI N &zen_ht LALT E     &zen_ht LCTRL I &zen_ht LSHFT O
-          &kp Z           &kp X           &kp C          &kp D          &kp V           &kp K        &zen_ht LEFT H &zen_ht DOWN COMMA &zen_ht UP DOT  &zen_ht RIGHT FSLH
+          &kp Z           &kp X           &kp C          &kp D          &kp V           &kp K        &kp H          &kp COMMA          &kp DOT         &kp FSLH
                                           &kp ESC        &lt NAV SPACE  &kp TAB         &kp RET      &lt NUM BSPC   &kp RCTRL
         >;
       };
@@ -153,7 +139,7 @@
         bindings = <
           &kp LG(N1) &kp LG(N2) &kp LG(N3) &kp LG(N4) &kp LG(N5)     &caps_word &kp HOME   &kp PG_DN    &kp PG_UP    &kp END
           &kp LSHFT  &kp LCTRL  &kp LALT   &kp LGUI   &kp U_CLIP     &kp U_SHOT &kp LEFT   &kp DOWN     &kp UP       &kp RIGHT
-          &kp U_UNDO &kp U_CUT  &kp U_COPY &kp U_PSTE &kp U_REDO     &kp C_PP   &kp C_PREV &vol_dn      &vol_up      &kp C_NEXT
+          &kp U_UNDO &kp U_CUT  &kp U_COPY &kp U_PSTE &kp U_REDO     &kp C_PP   &kp C_PREV &kp C_VOL_DN &kp C_VOL_UP &kp C_NEXT
                                 &kp ESC    &none      &kp TAB        &kp RET    &lt NUM BSPC &kp DEL
         >;
       };
@@ -161,7 +147,7 @@
       num_layer {
         label = "NUMPAD";
         bindings = <
-          &kp HOME   &kp PG_DN &kp PG_UP &kp END       &kp DEL     &kp EQUAL &kp N7 &kp N8 &kp N9 &kp PLUS
+          &none      &none     &none     &none         &kp DEL     &kp EQUAL &kp N7 &kp N8 &kp N9 &kp PLUS
           &kp LEFT   &kp DOWN  &kp UP    &kp RIGHT     &kp BSPC    &kp ASTRK &kp N4 &kp N5 &kp N6 &kp MINUS
           &kp U_UNDO &kp COMMA &kp DOT   &kp COLON     &kp RET     &kp N0    &kp N1 &kp N2 &kp N3 &kp FSLH
                                &kp ESC   &lt NAV SPACE &kp TAB     &kp RET   &none  &kp DEL
@@ -173,7 +159,7 @@
         bindings = <
           &bt BT_SEL 0           &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4        &none &kp F7 &kp F8 &kp F9 &kp F10
           &kp LSHFT              &kp LCTRL    &kp LALT     &kp LGUI     &none               &none &kp F4 &kp F5 &kp F6 &kp F11
-          &guard_bt BT_CLR_CMD 0 &none        &none        &none        &guard_reset 0 0    &none &kp F1 &kp F2 &kp F3 &kp F12
+          &guard_bt BT_CLR_CMD 0 &kp C_BRI_DN &kp C_BRI_UP &kp C_MUTE   &guard_reset 0 0    &none &kp F1 &kp F2 &kp F3 &kp F12
                                               &none        &none        &none               &none &none  &none
         >;
       };
