@@ -20,6 +20,8 @@ The keymap has the following benefits:
 
 ## Corne-ish Zen controls
 
+- Tap for the characters shown above. Hold a top-row key for 200 ms to type a digit (`Q W F P B` → `1 2 3 4 5`, `J L U Y '` → `6 7 8 9 0`). Hold `H , . /` for `← ↓ ↑ →`. Holding these keys no longer repeats the tapped character.
+- All 28 symbol combos work on the base layer. NAV has none. On NUM only the colon combo remains, on F4 + F5 (the R + S positions), for typing times.
 - The rightmost thumb key shown as Delete sends Right Control on the base layer. Bind it to push-to-talk in your dictation app. Hold Space for NAV and press the same thumb key for forward Delete.
 - Hold Space and press comma or period for volume down or up. Add Shift (A on NAV) for screen brightness down or up. Shift now selects brightness even with Option held, so these keys no longer send the macOS fine volume shortcut.
 
