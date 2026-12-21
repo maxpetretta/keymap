@@ -1,66 +1,275 @@
 [
   {
-    "name": "Keymap",
+    "name": "Corne-ish Zen · Colemak DHm",
     "author": "Max Petretta, maxp.co",
-    "notes": "# Keymap\n\nA combo-infused keymap for various QMK & ZMK boards, including: OLKB Planck v6, Boardsource Equals 48, Corne-ish Zen 3x5, and Ferris Sweep\n\n![A picture of a 3x5 split keymap](./keymap.png)\n\n[Link to keyboard-layout-editor](http://www.keyboard-layout-editor.com/#/gists/39d751b9dc2e97a37b8e29fe4aa87cc5)\n\n## Features\n\nThe keymap has the following benefits:\n\n- 36 key optimized (34 on [Sweep](./sweep/cradio.keymap))\n- Colemak DHm base layer\n- Convenient combos for symbols\n- Home-row modifiers on both hands\n- Macros for quickly taking a screenshot/viewing clipboard history (Alfred)\n- Useful CAPSWORD instead of useless CAPSLOCK\n- Only three total layers!\n\n## Inspiration\n\nIdeas for this keymap were drawn from the below resources:\n\n- [Colemak Mod-DH](https://colemakmods.github.io/mod-dh/)\n- [The Miryoku layout](https://github.com/manna-harbour/qmk_firmware/tree/miryoku/users/manna-harbour_miryoku)\n- [Skychil's Kombol layout](https://github.com/skychil/kombol)\n- [Jonas Hietala's T-34 layout](https://www.jonashietala.se/blog/2021/06/03/the-t-34-keyboard-layout/)\n- [Precondition's home row mods writeup](https://precondition.github.io/home-row-mods)\n- [gBoard's combo library](http://combos.gboards.ca/docs/install/)\n"
+    "notes": "# Corne-ish Zen · 3×5 + 3\n\nFour-layer ZMK layout. The top legend is the tap and the lower legend is the hold (200 ms). Press the two keys bordering a gold symbol within 40 ms. The 28 combos work on Base only.\n\nVoice sends Right Control. On NAV, Shift changes volume to display brightness. Hold both Space and Backspace for SYS. On SYS, hold Clear or Reset for two seconds while keeping both thumbs down. Clear forgets only the selected Bluetooth pairing.\n\n## Inspiration\n\nIdeas for this keymap were drawn from the below resources:\n\n- [Colemak Mod-DH](https://colemakmods.github.io/mod-dh/)\n- [The Miryoku layout](https://github.com/manna-harbour/qmk_firmware/tree/miryoku/users/manna-harbour_miryoku)\n- [Skychil's Kombol layout](https://github.com/skychil/kombol)\n- [Jonas Hietala's T-34 layout](https://www.jonashietala.se/blog/2021/06/03/the-t-34-keyboard-layout/)\n- [Precondition's home row mods writeup](https://precondition.github.io/home-row-mods)\n- [gBoard's combo library](http://combos.gboards.ca/docs/install/)\n",
+    "backcolor": "#edf1f6"
   },
   [
     {
-      "f": 6,
-      "w": 12,
-      "h": 0.5,
+      "p": "CHICKLET",
+      "a": 6,
+      "c": "#fafbfd",
+      "t": "#15283f",
+      "f": 8,
+      "f2": 8,
+      "w": 7,
+      "h": 0.65,
       "d": true
     },
-    "Base Layer"
+    "Corne-ish Zen",
+    {
+      "t": "#44566e",
+      "f": 3,
+      "f2": 3,
+      "w": 6.75,
+      "h": 0.65,
+      "d": true
+    },
+    "COLEMAK DHm   /   36 KEYS   /   4 LAYERS"
   ],
   [
     {
-      "y": -0.25,
-      "p": "CHICKLET",
+      "y": 0.1,
+      "t": "#15283f",
+      "f": 6,
+      "f2": 6,
+      "w": 4,
+      "h": 0.65,
+      "d": true
+    },
+    "00   Base",
+    {
+      "t": "#44566e",
+      "f": 3,
+      "f2": 3,
+      "w": 9.75,
+      "h": 0.65,
+      "d": true
+    },
+    "Lower labels show 200 ms holds   ·   Gold marks two-key combos"
+  ],
+  [
+    {
+      "y": -0.15,
+      "a": 5,
+      "t": "#15283f\n#265ea5",
+      "f": 5,
+      "f2": 3
+    },
+    "Q\n1",
+    {
+      "x": 0.25
+    },
+    "W\n2",
+    {
+      "x": 0.25
+    },
+    "F\n3",
+    {
+      "x": 0.25
+    },
+    "P\n4",
+    {
+      "x": 0.25
+    },
+    "B\n5",
+    {
+      "x": 1.75
+    },
+    "J\n6",
+    {
+      "x": 0.25
+    },
+    "L\n7",
+    {
+      "x": 0.25
+    },
+    "U\n8",
+    {
+      "x": 0.25
+    },
+    "Y\n9",
+    {
+      "x": 0.25
+    },
+    "'\n0"
+  ],
+  [
+    {
+      "y": 0.425
+    },
+    "A\n⇧",
+    {
+      "x": 0.25
+    },
+    "R\n⌃",
+    {
+      "x": 0.25
+    },
+    "S\n⌥",
+    {
+      "x": 0.25,
+      "n": true
+    },
+    "T\n⌘",
+    {
+      "x": 0.25,
       "a": 7,
-      "f": 5
+      "t": "#15283f",
+      "f2": 5
     },
-    "Q",
-    "W",
-    "F",
-    "P",
-    "B",
+    "G",
     {
-      "x": 2
+      "x": 1.75
     },
-    "J",
-    "L",
-    "U",
-    "Y",
+    "M",
     {
-      "f": 6
+      "x": 0.25,
+      "a": 5,
+      "t": "#15283f\n#265ea5",
+      "f2": 3,
+      "n": true
     },
-    "'"
+    "N\n⌘",
+    {
+      "x": 0.25
+    },
+    "E\n⌥",
+    {
+      "x": 0.25
+    },
+    "I\n⌃",
+    {
+      "x": 0.25
+    },
+    "O\n⇧"
   ],
   [
     {
-      "y": -0.75,
-      "x": 1.75,
+      "y": 0.425,
+      "a": 7,
+      "t": "#15283f",
+      "f2": 5
+    },
+    "Z",
+    {
+      "x": 0.25
+    },
+    "X",
+    {
+      "x": 0.25
+    },
+    "C",
+    {
+      "x": 0.25
+    },
+    "D",
+    {
+      "x": 0.25
+    },
+    "V",
+    {
+      "x": 1.75
+    },
+    "K",
+    {
+      "x": 0.25,
+      "a": 5,
+      "t": "#15283f\n#265ea5",
+      "f2": 3
+    },
+    "H\n←",
+    {
+      "x": 0.25
+    },
+    ",\n↓",
+    {
+      "x": 0.25
+    },
+    ".\n↑",
+    {
+      "x": 0.25
+    },
+    "/\n→"
+  ],
+  [
+    {
+      "y": 0.55,
+      "x": 3.125,
+      "a": 7,
+      "t": "#15283f",
+      "f": 3
+    },
+    "Esc",
+    {
+      "x": 0.125,
+      "a": 5,
+      "c": "#cbe2ff",
+      "t": "#15283f\n#265ea5",
+      "f": 2,
+      "f2": 3
+    },
+    "Space\nNAV",
+    {
+      "x": 0.125,
+      "a": 7,
+      "c": "#fafbfd",
+      "t": "#15283f",
+      "f": 3
+    },
+    "Tab",
+    {
+      "x": 1,
+      "f": 2,
+      "f2": 2
+    },
+    "Enter",
+    {
+      "x": 0.125,
+      "a": 5,
+      "c": "#ffd7e2",
+      "t": "#15283f\n#a52d51",
+      "f": 3,
+      "f2": 3
+    },
+    "Bksp\nNUM",
+    {
+      "x": 0.125,
+      "a": 7,
+      "c": "#c3efdf",
+      "t": "#15283f",
+      "f": 2,
+      "f2": 2
+    },
+    "Voice"
+  ],
+  [
+    {
+      "y": -5.15,
+      "x": 2.125,
+      "c": "#ffd684",
+      "t": "#492c00",
       "f": 4,
+      "f2": 4,
       "w": 0.5,
       "h": 0.5
     },
     "@",
     {
-      "x": 0.5,
+      "x": 0.75,
       "w": 0.5,
       "h": 0.5
     },
     "{",
     {
-      "x": 5.5,
+      "x": 6,
       "w": 0.5,
       "h": 0.5
     },
     "}",
     {
-      "x": 0.5,
-      "f": 5,
+      "x": 0.75,
       "w": 0.5,
       "h": 0.5
     },
@@ -68,376 +277,38 @@
   ],
   [
     {
-      "y": -0.25
-    },
-    "A\n\n\n\nshift",
-    "R\n\n\n\nctrl",
-    "S\n\n\n\nopt",
-    {
-      "n": true
-    },
-    "T\n\n\n\ncmd",
-    "G",
-    {
-      "x": 2
-    },
-    "M",
-    {
-      "n": true
-    },
-    "N\n\n\n\ncmd",
-    "E\n\n\n\nopt",
-    "I\n\n\n\nctrl",
-    "O\n\n\n\nshift"
-  ],
-  [
-    {
-      "y": -0.7000000000000002,
-      "x": 0.75,
-      "f": 4,
-      "w": 0.5,
-      "h": 0.5
-    },
-    "`",
-    {
-      "x": 0.5,
-      "w": 0.5,
-      "h": 0.5
-    },
-    ":",
-    {
-      "x": 0.5,
-      "w": 0.5,
-      "h": 0.5
-    },
-    "(",
-    {
-      "x": 5.5,
-      "w": 0.5,
-      "h": 0.5
-    },
-    ")",
-    {
-      "x": 0.5,
-      "w": 0.5,
-      "h": 0.5
-    },
-    "-",
-    {
-      "x": 0.5,
-      "w": 0.5,
-      "h": 0.5
-    },
-    "+"
-  ],
-  [
-    {
-      "y": -0.2999999999999998,
-      "f": 5
-    },
-    "Z",
-    "X",
-    "C",
-    "D",
-    "V",
-    {
-      "x": 2
-    },
-    "K",
-    "H",
-    {
-      "f": 6
-    },
-    ",",
-    ".",
-    {
-      "f": 5
-    },
-    "/"
-  ],
-  [
-    {
-      "y": -0.75,
-      "x": 0.75,
-      "w": 0.5,
-      "h": 0.5
-    },
-    "~",
-    {
-      "x": 0.5,
-      "f": 4,
-      "w": 0.5,
-      "h": 0.5
-    },
-    ";",
-    {
-      "x": 0.5,
-      "w": 0.5,
-      "h": 0.5
-    },
-    "[",
-    {
-      "x": 5.5,
-      "w": 0.5,
-      "h": 0.5
-    },
-    "]",
-    {
-      "x": 0.5,
-      "w": 0.5,
-      "h": 0.5
-    },
-    "_",
-    {
-      "x": 0.5,
-      "w": 0.5,
-      "h": 0.5
-    },
-    "?"
-  ],
-  [
-    {
-      "x": 2.5,
-      "f": 6
-    },
-    "<i class='mss mss-Unicode-Escape-3'></i>",
-    {
-      "c": "#73a0ec"
-    },
-    "&#9251;\n\n\n\nnav",
-    {
-      "c": "#cccccc"
-    },
-    "<i class='kb kb-Tab-1'></i>",
-    {
-      "x": 1
-    },
-    "<i class='kb kb-Return-2'></i>",
-    {
-      "c": "#ff6188"
-    },
-    "<i class='mss mss-Unicode-BackSpace-DeleteLeft-Big-2'></i>\n\n\n\nnum",
-    {
-      "c": "#cccccc"
-    },
-    "<i class='mss mss-Unicode-DeleteRight-Big-2'></i>"
-  ],
-  [
-    {
-      "y": 0.75,
-      "a": 4,
-      "w": 12,
-      "h": 0.5,
-      "d": true
-    },
-    "Navigation Layer"
-  ],
-  [
-    {
-      "y": -0.25,
-      "a": 7,
-      "f": 5
-    },
-    "<i class='mss mss-Unicode-Command-3'></i>1",
-    "<i class='mss mss-Unicode-Command-3'></i>2",
-    "<i class='mss mss-Unicode-Command-3'></i>3",
-    "<i class='mss mss-Unicode-Command-3'></i>4",
-    "<i class='mss mss-Unicode-Command-3'></i>5",
-    {
-      "x": 2
-    },
-    "⇪",
-    "<i class='kb kb-Arrows-Top-2'></i>",
-    "<i class='mss mss-Unicode-Page-Down-5'></i>",
-    "<i class='mss mss-Unicode-Page-Up-5'></i>",
-    "<i class='kb kb-Arrows-Bottom-2'></i>"
-  ],
-  [
-    "⇧",
-    "&#8963;",
-    "<i class='mss mss-Unicode-Option-3'></i>",
-    {
-      "n": true
-    },
-    "<i class='mss mss-Unicode-Command-3'></i>",
-    "<i class='fa fa-clipboard'></i>",
-    {
-      "x": 2
-    },
-    "<i class='fa fa-camera'></i>",
-    {
-      "f": 6,
-      "n": true
-    },
-    "<i class='kb kb-Arrows-Left'></i>",
-    "<i class='kb kb-Arrows-Down'></i>",
-    "<i class='kb kb-Arrows-Up'></i>",
-    "<i class='kb kb-Arrows-Right'></i>"
-  ],
-  [
-    {
-      "f": 5
-    },
-    "<i class='kb kb-Undo-3'></i>",
-    "<i class='kb kb-Scissors-2'></i>",
-    "<i class='kb kb-Unicode-Page-Up-1'></i>",
-    "<i class='kb kb-Unicode-Page-Down-1'></i>",
-    "<i class='mss mss-Redo-2'></i>",
-    {
-      "x": 2
-    },
-    "<i class='kb kb-Multimedia-Play-Pause'></i>",
-    "<i class='kb kb-Multimedia-Rewind-Start'></i>",
-    "<i class='kb kb-Multimedia-Volume-Down-2'></i>",
-    "<i class='kb kb-Multimedia-Volume-Up-2'></i>",
-    "<i class='kb kb-Multimedia-FastForward-End'></i>"
-  ],
-  [
-    {
-      "y": 0.25,
-      "x": 2.5,
-      "f": 6
-    },
-    "",
-    {
-      "c": "#73a0ec"
-    },
-    "",
-    {
-      "c": "#cccccc"
-    },
-    "",
-    {
-      "x": 1
-    },
-    "<i class='kb kb-Return-2'></i>",
-    "<i class='mss mss-Unicode-BackSpace-DeleteLeft-Big-2'></i>",
-    "<i class='mss mss-Unicode-DeleteRight-Big-2'></i>"
-  ],
-  [
-    {
-      "y": 0.75,
-      "a": 4,
-      "w": 12,
-      "h": 0.5,
-      "d": true
-    },
-    "Numpad Layer"
-  ],
-  [
-    {
-      "y": -0.34999999999999964,
-      "a": 7,
-      "f": 5
-    },
-    "<i class='fa fa-feed'></i>1",
-    "F7",
-    "F8",
-    "F9",
-    "F10",
-    {
-      "x": 2
-    },
-    "=",
-    "7",
-    "8",
-    "9",
-    "+"
-  ],
-  [
-    "<i class='fa fa-feed'></i>2",
-    "F4",
-    "F5",
-    {
-      "n": true
-    },
-    "F6",
-    "F11",
-    {
-      "x": 2
-    },
-    "*",
-    {
-      "n": true
-    },
-    "4",
-    "5",
-    "6",
-    "-"
-  ],
-  [
-    "<i class='fa fa-feed'></i>3",
-    "F1",
-    "F2",
-    "F3",
-    "F12",
-    {
-      "x": 2
-    },
-    "0",
-    "1",
-    "2",
-    "3",
-    "/"
-  ],
-  [
-    {
-      "y": 0.25,
-      "x": 2.5,
-      "f": 6
-    },
-    "<i class='mss mss-Unicode-Escape-3'></i>",
-    "&#9251;",
-    "<i class='kb kb-Tab-1'></i>",
-    {
-      "x": 1
-    },
-    "<i class='fa fa-rss'></i>CLR",
-    {
-      "c": "#ff6188"
-    },
-    "",
-    {
-      "c": "#cccccc"
-    },
-    ""
-  ],
-  [
-    {
-      "r": 0.01,
-      "y": -14.9,
-      "x": 1.25,
-      "f": 4,
+      "y": -0.2875,
+      "x": 1.5,
       "w": 0.5,
       "h": 0.5
     },
     "!",
     {
-      "x": 0.5,
+      "x": 0.75,
       "w": 0.5,
       "h": 0.5
     },
     "#",
     {
-      "x": 0.5,
+      "x": 0.75,
       "w": 0.5,
       "h": 0.5
     },
     "$",
     {
-      "x": 4.5,
+      "x": 4.75,
       "w": 0.5,
       "h": 0.5
     },
     "=",
     {
-      "x": 0.5,
+      "x": 0.75,
       "w": 0.5,
       "h": 0.5
     },
     "|",
     {
-      "x": 0.5,
+      "x": 0.75,
       "w": 0.5,
       "h": 0.5
     },
@@ -445,42 +316,805 @@
   ],
   [
     {
-      "x": 1.25,
+      "y": -0.2875,
+      "x": 0.875,
+      "w": 0.5,
+      "h": 0.5
+    },
+    "`",
+    {
+      "x": 0.75,
+      "w": 0.5,
+      "h": 0.5
+    },
+    ":",
+    {
+      "x": 0.75,
+      "w": 0.5,
+      "h": 0.5
+    },
+    "(",
+    {
+      "x": 6,
+      "w": 0.5,
+      "h": 0.5
+    },
+    ")",
+    {
+      "x": 0.75,
+      "w": 0.5,
+      "h": 0.5
+    },
+    "-",
+    {
+      "x": 0.75,
+      "w": 0.5,
+      "h": 0.5
+    },
+    "+"
+  ],
+  [
+    {
+      "y": -0.2875,
+      "x": 1.5,
       "w": 0.5,
       "h": 0.5
     },
     "%",
     {
-      "x": 0.5,
+      "x": 0.75,
       "w": 0.5,
       "h": 0.5
     },
     "^",
     {
-      "x": 0.5,
+      "x": 0.75,
       "w": 0.5,
       "h": 0.5
     },
     "&",
     {
-      "x": 4.5,
-      "f": 5,
+      "x": 4.75,
       "w": 0.5,
       "h": 0.5
     },
     "*",
     {
-      "x": 0.5,
-      "f": 4,
+      "x": 0.75,
       "w": 0.5,
       "h": 0.5
     },
     "<",
     {
-      "x": 0.5,
+      "x": 0.75,
       "w": 0.5,
       "h": 0.5
     },
     ">"
+  ],
+  [
+    {
+      "y": -0.2875,
+      "x": 0.875,
+      "w": 0.5,
+      "h": 0.5
+    },
+    "~",
+    {
+      "x": 0.75,
+      "w": 0.5,
+      "h": 0.5
+    },
+    ";",
+    {
+      "x": 0.75,
+      "w": 0.5,
+      "h": 0.5
+    },
+    "[",
+    {
+      "x": 6,
+      "w": 0.5,
+      "h": 0.5
+    },
+    "]",
+    {
+      "x": 0.75,
+      "w": 0.5,
+      "h": 0.5
+    },
+    "_",
+    {
+      "x": 0.75,
+      "w": 0.5,
+      "h": 0.5
+    },
+    "?"
+  ],
+  [
+    {
+      "y": 1.8,
+      "a": 6,
+      "c": "#fafbfd",
+      "t": "#265ea5",
+      "f": 6,
+      "f2": 6,
+      "w": 4,
+      "h": 0.65,
+      "d": true
+    },
+    "01   Navigation",
+    {
+      "t": "#44566e",
+      "f": 3,
+      "f2": 3,
+      "w": 9.75,
+      "h": 0.65,
+      "d": true
+    },
+    "Hold Space   ·   Shift changes volume to brightness"
+  ],
+  [
+    {
+      "y": -0.15,
+      "a": 7,
+      "t": "#15283f",
+      "f": 4,
+      "f2": 4
+    },
+    "⌘1",
+    {
+      "x": 0.25
+    },
+    "⌘2",
+    {
+      "x": 0.25
+    },
+    "⌘3",
+    {
+      "x": 0.25
+    },
+    "⌘4",
+    {
+      "x": 0.25
+    },
+    "⌘5",
+    {
+      "x": 1.75,
+      "a": 5,
+      "t": "#15283f\n#15283f",
+      "f": 3,
+      "f2": 2
+    },
+    "Caps\nWord",
+    {
+      "x": 0.25,
+      "a": 7,
+      "t": "#15283f",
+      "f2": 3
+    },
+    "Home",
+    {
+      "x": 0.25
+    },
+    "PgDn",
+    {
+      "x": 0.25
+    },
+    "PgUp",
+    {
+      "x": 0.25
+    },
+    "End"
+  ],
+  [
+    {
+      "y": 0.075,
+      "f": 5,
+      "f2": 5
+    },
+    "⇧",
+    {
+      "x": 0.25
+    },
+    "⌃",
+    {
+      "x": 0.25
+    },
+    "⌥",
+    {
+      "x": 0.25,
+      "n": true
+    },
+    "⌘",
+    {
+      "x": 0.25,
+      "f": 3,
+      "f2": 3
+    },
+    "Clip",
+    {
+      "x": 1.75
+    },
+    "Shot",
+    {
+      "x": 0.25,
+      "c": "#dcecff",
+      "f": 5,
+      "f2": 5,
+      "n": true
+    },
+    "←",
+    {
+      "x": 0.25
+    },
+    "↓",
+    {
+      "x": 0.25
+    },
+    "↑",
+    {
+      "x": 0.25
+    },
+    "→"
+  ],
+  [
+    {
+      "y": 0.075,
+      "c": "#fafbfd",
+      "f": 3,
+      "f2": 3
+    },
+    "Undo",
+    {
+      "x": 0.25
+    },
+    "Cut",
+    {
+      "x": 0.25
+    },
+    "Copy",
+    {
+      "x": 0.25,
+      "f": 2,
+      "f2": 2
+    },
+    "Paste",
+    {
+      "x": 0.25,
+      "f": 3,
+      "f2": 3
+    },
+    "Redo",
+    {
+      "x": 1.75
+    },
+    "▶ Ⅱ",
+    {
+      "x": 0.25
+    },
+    "Prev",
+    {
+      "x": 0.25,
+      "a": 5,
+      "t": "#15283f\n#265ea5",
+      "f": 2,
+      "f2": 2
+    },
+    "Vol −\nBri −",
+    {
+      "x": 0.25
+    },
+    "Vol +\nBri +",
+    {
+      "x": 0.25,
+      "a": 7,
+      "t": "#15283f",
+      "f": 3,
+      "f2": 3
+    },
+    "Next"
+  ],
+  [
+    {
+      "y": 0.2,
+      "x": 3.125
+    },
+    "Esc",
+    {
+      "x": 0.125,
+      "c": "#265ea5",
+      "t": "#ffffff"
+    },
+    "Held",
+    {
+      "x": 0.125,
+      "c": "#fafbfd",
+      "t": "#15283f"
+    },
+    "Tab",
+    {
+      "x": 1,
+      "f": 2,
+      "f2": 2
+    },
+    "Enter",
+    {
+      "x": 0.125,
+      "a": 5,
+      "c": "#ffd7e2",
+      "t": "#15283f\n#6947ae",
+      "f": 3,
+      "f2": 3
+    },
+    "Bksp\nSYS",
+    {
+      "x": 0.125,
+      "a": 7,
+      "c": "#fafbfd",
+      "t": "#15283f"
+    },
+    "Del"
+  ],
+  [
+    {
+      "y": 0.5,
+      "a": 6,
+      "t": "#a52d51",
+      "f": 6,
+      "f2": 6,
+      "w": 4,
+      "h": 0.65,
+      "d": true
+    },
+    "02   Numpad",
+    {
+      "t": "#44566e",
+      "f": 3,
+      "f2": 3,
+      "w": 9.75,
+      "h": 0.65,
+      "d": true
+    },
+    "Hold Backspace   ·   Edit on the left, type numbers on the right"
+  ],
+  [
+    {
+      "y": -0.15,
+      "a": 7,
+      "t": "#15283f"
+    },
+    "Home",
+    {
+      "x": 0.25
+    },
+    "PgDn",
+    {
+      "x": 0.25
+    },
+    "PgUp",
+    {
+      "x": 0.25
+    },
+    "End",
+    {
+      "x": 0.25
+    },
+    "Del",
+    {
+      "x": 1.75,
+      "f": 5,
+      "f2": 5
+    },
+    "=",
+    {
+      "x": 0.25,
+      "c": "#fff1f4"
+    },
+    "7",
+    {
+      "x": 0.25
+    },
+    "8",
+    {
+      "x": 0.25
+    },
+    "9",
+    {
+      "x": 0.25,
+      "c": "#fafbfd"
+    },
+    "+"
+  ],
+  [
+    {
+      "y": 0.075,
+      "c": "#dcecff"
+    },
+    "←",
+    {
+      "x": 0.25
+    },
+    "↓",
+    {
+      "x": 0.25
+    },
+    "↑",
+    {
+      "x": 0.25,
+      "n": true
+    },
+    "→",
+    {
+      "x": 0.25,
+      "c": "#fafbfd",
+      "f": 3,
+      "f2": 3
+    },
+    "Bksp",
+    {
+      "x": 1.75,
+      "f": 5,
+      "f2": 5
+    },
+    "*",
+    {
+      "x": 0.25,
+      "c": "#fff1f4",
+      "n": true
+    },
+    "4",
+    {
+      "x": 0.25
+    },
+    "5",
+    {
+      "x": 0.25
+    },
+    "6",
+    {
+      "x": 0.25,
+      "c": "#fafbfd"
+    },
+    "−"
+  ],
+  [
+    {
+      "y": 0.075,
+      "f": 3,
+      "f2": 3
+    },
+    "Undo",
+    {
+      "x": 0.25,
+      "f": 5,
+      "f2": 5
+    },
+    ",",
+    {
+      "x": 0.25
+    },
+    ".",
+    {
+      "x": 0.25
+    },
+    ":",
+    {
+      "x": 0.25,
+      "f": 2,
+      "f2": 2
+    },
+    "Enter",
+    {
+      "x": 1.75,
+      "c": "#fff1f4",
+      "f": 5,
+      "f2": 5
+    },
+    "0",
+    {
+      "x": 0.25
+    },
+    "1",
+    {
+      "x": 0.25
+    },
+    "2",
+    {
+      "x": 0.25
+    },
+    "3",
+    {
+      "x": 0.25,
+      "c": "#fafbfd"
+    },
+    "/"
+  ],
+  [
+    {
+      "y": 0.2,
+      "x": 3.125,
+      "f": 3,
+      "f2": 3
+    },
+    "Esc",
+    {
+      "x": 0.125,
+      "a": 5,
+      "c": "#cbe2ff",
+      "t": "#15283f\n#6947ae",
+      "f": 2,
+      "f2": 3
+    },
+    "Space\nSYS",
+    {
+      "x": 0.125,
+      "a": 7,
+      "c": "#fafbfd",
+      "t": "#15283f",
+      "f": 3
+    },
+    "Tab",
+    {
+      "x": 1,
+      "f": 2,
+      "f2": 2
+    },
+    "Enter",
+    {
+      "x": 0.125,
+      "c": "#a52d51",
+      "t": "#ffffff",
+      "f": 3,
+      "f2": 3
+    },
+    "Held",
+    {
+      "x": 0.125,
+      "c": "#fafbfd",
+      "t": "#15283f"
+    },
+    "Del"
+  ],
+  [
+    {
+      "y": 0.5,
+      "a": 6,
+      "t": "#6947ae",
+      "f": 6,
+      "f2": 6,
+      "w": 4,
+      "h": 0.65,
+      "d": true
+    },
+    "03   System",
+    {
+      "t": "#44566e",
+      "f": 3,
+      "f2": 3,
+      "w": 9.75,
+      "h": 0.65,
+      "d": true
+    },
+    "Hold Space + Backspace   ·   Hold Clear or Reset for 2 seconds"
+  ],
+  [
+    {
+      "y": -0.15,
+      "a": 7,
+      "c": "#e5ddf8",
+      "t": "#15283f"
+    },
+    "BT 1",
+    {
+      "x": 0.25
+    },
+    "BT 2",
+    {
+      "x": 0.25
+    },
+    "BT 3",
+    {
+      "x": 0.25
+    },
+    "BT 4",
+    {
+      "x": 0.25
+    },
+    "BT 5",
+    {
+      "x": 1.75,
+      "c": "#dfe5ed",
+      "f": 5,
+      "f2": 5
+    },
+    "",
+    {
+      "x": 0.25,
+      "c": "#f4f0fc",
+      "f": 4,
+      "f2": 4
+    },
+    "F7",
+    {
+      "x": 0.25
+    },
+    "F8",
+    {
+      "x": 0.25
+    },
+    "F9",
+    {
+      "x": 0.25,
+      "f": 3,
+      "f2": 3
+    },
+    "F10"
+  ],
+  [
+    {
+      "y": 0.075,
+      "c": "#fafbfd",
+      "f": 5,
+      "f2": 5
+    },
+    "⇧",
+    {
+      "x": 0.25
+    },
+    "⌃",
+    {
+      "x": 0.25
+    },
+    "⌥",
+    {
+      "x": 0.25,
+      "n": true
+    },
+    "⌘",
+    {
+      "x": 0.25,
+      "c": "#dfe5ed"
+    },
+    "",
+    {
+      "x": 1.75
+    },
+    "",
+    {
+      "x": 0.25,
+      "c": "#f4f0fc",
+      "f": 4,
+      "f2": 4,
+      "n": true
+    },
+    "F4",
+    {
+      "x": 0.25
+    },
+    "F5",
+    {
+      "x": 0.25
+    },
+    "F6",
+    {
+      "x": 0.25,
+      "f": 3,
+      "f2": 3
+    },
+    "F11"
+  ],
+  [
+    {
+      "y": 0.075,
+      "a": 5,
+      "c": "#ffd9cc",
+      "t": "#15283f\n#a13216",
+      "f": 2,
+      "f2": 2
+    },
+    "Clear\n2 sec",
+    {
+      "x": 0.25,
+      "a": 7,
+      "c": "#dfe5ed",
+      "t": "#15283f",
+      "f": 5,
+      "f2": 5
+    },
+    "",
+    {
+      "x": 0.25
+    },
+    "",
+    {
+      "x": 0.25
+    },
+    "",
+    {
+      "x": 0.25,
+      "a": 5,
+      "c": "#ffd9cc",
+      "t": "#15283f\n#a13216",
+      "f": 2,
+      "f2": 2
+    },
+    "Reset\n2 sec",
+    {
+      "x": 1.75,
+      "a": 7,
+      "c": "#dfe5ed",
+      "t": "#15283f",
+      "f": 5,
+      "f2": 5
+    },
+    "",
+    {
+      "x": 0.25,
+      "c": "#f4f0fc",
+      "f": 4,
+      "f2": 4
+    },
+    "F1",
+    {
+      "x": 0.25
+    },
+    "F2",
+    {
+      "x": 0.25
+    },
+    "F3",
+    {
+      "x": 0.25,
+      "f": 3,
+      "f2": 3
+    },
+    "F12"
+  ],
+  [
+    {
+      "y": 0.2,
+      "x": 3.125,
+      "c": "#dfe5ed",
+      "f": 5,
+      "f2": 5
+    },
+    "",
+    {
+      "x": 0.125,
+      "c": "#6947ae",
+      "t": "#ffffff",
+      "f": 3,
+      "f2": 3
+    },
+    "Held",
+    {
+      "x": 0.125,
+      "c": "#dfe5ed",
+      "t": "#15283f",
+      "f": 5,
+      "f2": 5
+    },
+    "",
+    {
+      "x": 1
+    },
+    "",
+    {
+      "x": 0.125,
+      "c": "#6947ae",
+      "t": "#ffffff",
+      "f": 3,
+      "f2": 3
+    },
+    "Held",
+    {
+      "x": 0.125,
+      "c": "#dfe5ed",
+      "t": "#15283f",
+      "f": 5,
+      "f2": 5
+    },
+    ""
   ]
 ]

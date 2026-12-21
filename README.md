@@ -2,11 +2,9 @@
 
 A combo-infused keymap for various QMK & ZMK boards, including: OLKB Planck v6, Boardsource Equals 48, Corne-ish Zen 3x5, and Ferris Sweep
 
-![Original three-layer 3x5 split keymap](./keymap.png)
+![Corne-ish Zen with Base, Navigation, Numpad and System layers. Gold symbols sit between the two keys that trigger them.](./keymap.png)
 
-The diagram shows the original layout. See [Corne-ish Zen controls](#corne-ish-zen-controls) for the four-layer Zen layout.
-
-[Link to keyboard-layout-editor](http://www.keyboard-layout-editor.com/#/gists/39d751b9dc2e97a37b8e29fe4aa87cc5)
+Download [keymap.json](./keymap.json) and open it in [Keyboard Layout Editor](https://www.keyboard-layout-editor.com/) to edit the four-layer diagram. The [original three-layer layout](https://www.keyboard-layout-editor.com/#/gists/39d751b9dc2e97a37b8e29fe4aa87cc5) is still available for reference.
 
 ## Features
 
@@ -23,7 +21,7 @@ The keymap has the following benefits:
 
 - Tap for the characters shown above. Hold a top-row key for 200 ms to type a digit (`Q W F P B` → `1 2 3 4 5`, `J L U Y '` → `6 7 8 9 0`). Hold `H , . /` for `← ↓ ↑ →`. Holding these keys no longer repeats the tapped character.
 - All 28 symbol combos work only on the base layer.
-- The rightmost thumb key shown as Delete sends Right Control on the base layer. Bind it to push-to-talk in your dictation app. Hold Space for NAV and press the same thumb key for forward Delete.
+- The Voice thumb key sends Right Control on the base layer. Bind it to push-to-talk in your dictation app. Hold Space for NAV and press the same thumb key for forward Delete.
 - Hold Space and press comma or period for volume down or up. Add Shift (A on NAV) for screen brightness down or up. Shift now selects brightness even with Option held, so these keys no longer send the macOS fine volume shortcut.
 - Hold Backspace for NUM. Use the left hand to navigate and edit while entering numbers with the right. The left Enter key lets you submit without moving your right thumb.
 
