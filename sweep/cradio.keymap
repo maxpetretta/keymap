@@ -6,6 +6,7 @@
 #define COL 0
 #define NAV 1
 #define NUM 2
+#define SYS 3
 
 // MACROS
 #define U_UNDO  LG(Z)
@@ -19,9 +20,10 @@
 // CONFIGURATION
 #define COMBO(NAME, KEYPOS) \
   combo_##NAME { \
-      timeout-ms = <40>; \
-      key-positions = <KEYPOS>; \
-      bindings = <&kp NAME>; \
+    timeout-ms = <40>; \
+    key-positions = <KEYPOS>; \
+    layers = <COL>; \
+    bindings = <&kp NAME>; \
   };
 
 &lt {
@@ -36,35 +38,65 @@
 
 // KEYMAP
 / {
+  conditional_layers {
+    compatible = "zmk,conditional-layers";
+    system_layer {
+      if-layers = <NAV NUM>;
+      then-layer = <SYS>;
+    };
+  };
+
   behaviors {
     hm: homerow_mods {
       compatible = "zmk,behavior-hold-tap";
-      label = "HOMEROW_MODS";
       #binding-cells = <2>;
       tapping-term-ms = <200>;
-      quick_tap_ms = <0>;
+      quick-tap-ms = <0>;
       flavor = "tap-preferred";
       bindings = <&kp>, <&kp>;
     };
 
     td_TAB: tap_dance_tab {
-          compatible = "zmk,behavior-tap-dance";
-          #binding-cells = <0>;
-          tapping-term-ms = <180>;
-          bindings = <&kp TAB>, <&kp ESC>;
-      };
-  
+      compatible = "zmk,behavior-tap-dance";
+      #binding-cells = <0>;
+      tapping-term-ms = <180>;
+      bindings = <&kp TAB>, <&kp ESC>;
+    };
+
+    // Tap Enter, double-tap Delete, hold for push-to-talk.
     td_RET: tap_dance_ret {
-          compatible = "zmk,behavior-tap-dance";
-          #binding-cells = <0>;
-          tapping-term-ms = <170>;
-          bindings = <&kp RET>, <&kp DEL>;
-      };
+      compatible = "zmk,behavior-tap-dance";
+      #binding-cells = <0>;
+      tapping-term-ms = <170>;
+      bindings = <&hm RCTRL RET>, <&kp DEL>;
+    };
+
+    // Only the guard key itself may be released first. Releasing a thumb
+    // during the two seconds cancels the action by forcing the no-op tap.
+    guard_bt: guard_bluetooth_clear {
+      compatible = "zmk,behavior-hold-tap";
+      #binding-cells = <2>;
+      flavor = "tap-preferred";
+      tapping-term-ms = <2000>;
+      hold-trigger-on-release;
+      hold-trigger-key-positions = <20>; // Z
+      bindings = <&bt>, <&none>;
+    };
+
+    guard_reset: guard_system_reset {
+      compatible = "zmk,behavior-hold-tap";
+      #binding-cells = <2>;
+      flavor = "tap-preferred";
+      tapping-term-ms = <2000>;
+      hold-trigger-on-release;
+      hold-trigger-key-positions = <24>; // V
+      bindings = <&sys_reset>, <&none>;
+    };
   };
-  
+
   combos {
     compatible = "zmk,combos";
-    
+
     // Left-hand combos
     COMBO(AT_SIGN, 1 2)
     COMBO(LEFT_BRACE, 2 3)
@@ -79,7 +111,7 @@
     COMBO(AMPERSAND, 13 23)
     COMBO(TILDE, 20 21)
     COMBO(SEMICOLON, 21 22)
-    COMBO(LEFT_BRACKET, 22 23) 
+    COMBO(LEFT_BRACKET, 22 23)
 
     // Right-hand combos
     COMBO(RIGHT_BRACE, 6 7)
@@ -102,32 +134,42 @@
     compatible = "zmk,keymap";
 
     col_layer {
-      label = "COLMAK";
+      display-name = "COLMAK";
       bindings = <
-        &kp Q       &kp W       &kp F       &kp P         &kp B       &kp J   &kp L        &kp U      &kp Y       &kp SQT
-        &hm LSHFT A &hm LCTRL R &hm LALT S  &hm LGUI T    &kp G       &kp M   &hm LGUI N   &hm LALT E &hm LCTRL I &hm LSHFT O
-        &kp Z       &kp X       &kp C       &kp D         &kp V       &kp K   &kp H        &kp COMMA  &kp DOT     &kp FSLH
-                                            &lt NAV SPACE &td_TAB     &td_RET &lt NUM BSPC
+        &kp Q         &kp W         &kp F         &kp P         &kp B       &kp J   &kp L         &kp U         &kp Y         &kp SQT
+        &hm LSHFT A   &hm LCTRL R   &hm LALT S    &hm LGUI T    &kp G       &kp M   &hm LGUI N    &hm LALT E    &hm LCTRL I   &hm LSHFT O
+        &kp Z         &kp X         &kp C         &kp D         &kp V       &kp K   &kp H         &kp COMMA     &kp DOT       &kp FSLH
+                                                  &lt NAV SPACE &td_TAB     &td_RET &lt NUM BSPC
       >;
     };
 
     nav_layer {
-      label = "ARROWS";
+      display-name = "ARROWS";
       bindings = <
         &kp LG(N1) &kp LG(N2) &kp LG(N3) &kp LG(N4) &kp LG(N5)     &caps_word &kp HOME   &kp PG_DN    &kp PG_UP    &kp END
         &kp LSHFT  &kp LCTRL  &kp LALT   &kp LGUI   &kp U_CLIP     &kp U_SHOT &kp LEFT   &kp DOWN     &kp UP       &kp RIGHT
         &kp U_UNDO &kp U_CUT  &kp U_COPY &kp U_PSTE &kp U_REDO     &kp C_PP   &kp C_PREV &kp C_VOL_DN &kp C_VOL_UP &kp C_NEXT
-                                         &none      &none          &td_RET    &kp BSPC
+                                         &none      &td_TAB        &td_RET    &lt NUM BSPC
       >;
     };
 
     num_layer {
-      label = "NUMPAD";
+      display-name = "NUMPAD";
       bindings = <
-        &bt BT_SEL 0 &kp F7 &kp F8  &kp F9    &kp F10     &kp EQUAL  &kp N7 &kp N8 &kp N9 &kp PLUS
-        &bt BT_SEL 1 &kp F4 &kp F5  &kp F6    &kp F11     &kp ASTRK  &kp N4 &kp N5 &kp N6 &kp MINUS
-        &bt BT_SEL 2 &kp F1 &kp F2  &kp F3    &kp F12     &kp N0     &kp N1 &kp N2 &kp N3 &kp FSLH
-                                    &kp SPACE &td_TAB     &bt BT_CLR &none
+        &none      &none     &none     &none         &kp DEL     &kp EQUAL &kp N7 &kp N8 &kp N9 &kp PLUS
+        &kp LEFT   &kp DOWN  &kp UP    &kp RIGHT     &kp BSPC    &kp ASTRK &kp N4 &kp N5 &kp N6 &kp MINUS
+        &kp U_UNDO &kp COMMA &kp DOT   &kp COLON     &kp RET     &kp N0    &kp N1 &kp N2 &kp N3 &kp FSLH
+                                       &lt NAV SPACE &td_TAB     &td_RET   &none
+      >;
+    };
+
+    sys_layer {
+      display-name = "SYSTEM";
+      bindings = <
+        &bt BT_SEL 0           &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4        &none &kp F7 &kp F8 &kp F9 &kp F10
+        &kp LSHFT              &kp LCTRL    &kp LALT     &kp LGUI     &none               &none &kp F4 &kp F5 &kp F6 &kp F11
+        &guard_bt BT_CLR_CMD 0 &kp C_BRI_DN &kp C_BRI_UP &kp C_MUTE   &guard_reset 0 0    &none &kp F1 &kp F2 &kp F3 &kp F12
+                                                         &none        &none               &none &none
       >;
     };
   };
