@@ -18,6 +18,11 @@ The keymap has the following benefits:
 - Useful CAPSWORD instead of useless CAPSLOCK
 - Only three total layers!
 
+## Corne-ish Zen controls
+
+- The rightmost thumb key shown as Delete sends Right Control on the base layer. Bind it to push-to-talk in your dictation app. Hold Space for NAV and press the same thumb key for forward Delete.
+- Hold Space and press comma or period for volume down or up. Add Shift (A on NAV) for screen brightness down or up. Shift now selects brightness even with Option held, so these keys no longer send the macOS fine volume shortcut.
+
 ## Inspiration
 
 Ideas for this keymap were drawn from the below resources:
