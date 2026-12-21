@@ -127,9 +127,9 @@
       col_layer {
         display-name = "COLMAK";
         bindings = <
-          &kp Q           &kp W           &kp F          &kp P          &kp B           &kp J        &kp L          &kp U              &kp Y           &kp SQT
+          &zen_ht N1 Q    &zen_ht N2 W    &zen_ht N3 F   &zen_ht N4 P   &zen_ht N5 B    &zen_ht N6 J &zen_ht N7 L   &zen_ht N8 U       &zen_ht N9 Y    &zen_ht N0 SQT
           &zen_ht LSHFT A &zen_ht LCTRL R &zen_ht LALT S &zen_ht LGUI T &kp G           &kp M        &zen_ht LGUI N &zen_ht LALT E     &zen_ht LCTRL I &zen_ht LSHFT O
-          &kp Z           &kp X           &kp C          &kp D          &kp V           &kp K        &kp H          &kp COMMA          &kp DOT         &kp FSLH
+          &kp Z           &kp X           &kp C          &kp D          &kp V           &kp K        &zen_ht LEFT H &zen_ht DOWN COMMA &zen_ht UP DOT  &zen_ht RIGHT FSLH
                                           &kp ESC        &lt NAV SPACE  &kp TAB         &kp RET      &lt NUM BSPC   &kp RCTRL
         >;
       };

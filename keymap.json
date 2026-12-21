@@ -2,7 +2,7 @@
   {
     "name": "Corne-ish Zen · Colemak DHm",
     "author": "Max Petretta, maxp.co",
-    "notes": "# Corne-ish Zen · 3×5 + 3\n\nFour-layer ZMK layout. On Base, hold the home-row modifiers or thumb layer keys for 200 ms to use their lower legends. Press the two keys bordering a gold symbol within 40 ms. The 28 combos work on Base only.\n\nVoice sends Right Control. Hold Space for NAV and use comma or period for volume. Hold both Space and Backspace for SYS. Press X or C for display brightness down or up, or D to toggle mute. On SYS, hold Clear or Reset for two seconds while keeping both thumbs down. Clear forgets only the selected Bluetooth pairing.\n\n## Inspiration\n\nIdeas for this keymap were drawn from the below resources:\n\n- [Colemak Mod-DH](https://colemakmods.github.io/mod-dh/)\n- [The Miryoku layout](https://github.com/manna-harbour/qmk_firmware/tree/miryoku/users/manna-harbour_miryoku)\n- [Skychil's Kombol layout](https://github.com/skychil/kombol)\n- [Jonas Hietala's T-34 layout](https://www.jonashietala.se/blog/2021/06/03/the-t-34-keyboard-layout/)\n- [Precondition's home row mods writeup](https://precondition.github.io/home-row-mods)\n- [gBoard's combo library](http://combos.gboards.ca/docs/install/)\n",
+    "notes": "# Corne-ish Zen · 3×5 + 3\n\nFour-layer ZMK layout. On Base, tap for the upper legend or hold for 200 ms for the lower legend, including digits and arrows. Press the two keys bordering a gold symbol within 40 ms. The 28 combos work on Base only.\n\nVoice sends Right Control. Hold Space for NAV and use comma or period for volume. Hold both Space and Backspace for SYS. Press X or C for display brightness down or up, or D to toggle mute. On SYS, hold Clear or Reset for two seconds while keeping both thumbs down. Clear forgets only the selected Bluetooth pairing.\n\n## Inspiration\n\nIdeas for this keymap were drawn from the below resources:\n\n- [Colemak Mod-DH](https://colemakmods.github.io/mod-dh/)\n- [The Miryoku layout](https://github.com/manna-harbour/qmk_firmware/tree/miryoku/users/manna-harbour_miryoku)\n- [Skychil's Kombol layout](https://github.com/skychil/kombol)\n- [Jonas Hietala's T-34 layout](https://www.jonashietala.se/blog/2021/06/03/the-t-34-keyboard-layout/)\n- [Precondition's home row mods writeup](https://precondition.github.io/home-row-mods)\n- [gBoard's combo library](http://combos.gboards.ca/docs/install/)\n",
     "backcolor": "#edf1f6"
   },
   [
@@ -52,55 +52,52 @@
   [
     {
       "y": -0.15,
-      "a": 7,
-      "t": "#15283f",
+      "a": 5,
+      "t": "#15283f\n#265ea5",
       "f": 5,
-      "f2": 5
+      "f2": 3
     },
-    "Q",
+    "Q\n1",
     {
       "x": 0.25
     },
-    "W",
+    "W\n2",
     {
       "x": 0.25
     },
-    "F",
+    "F\n3",
     {
       "x": 0.25
     },
-    "P",
+    "P\n4",
     {
       "x": 0.25
     },
-    "B",
+    "B\n5",
     {
       "x": 1.75
     },
-    "J",
+    "J\n6",
     {
       "x": 0.25
     },
-    "L",
+    "L\n7",
     {
       "x": 0.25
     },
-    "U",
+    "U\n8",
     {
       "x": 0.25
     },
-    "Y",
+    "Y\n9",
     {
       "x": 0.25
     },
-    "'"
+    "'\n0"
   ],
   [
     {
-      "y": 0.425,
-      "a": 5,
-      "t": "#15283f\n#265ea5",
-      "f2": 3
+      "y": 0.425
     },
     "A\n⇧",
     {
@@ -177,28 +174,32 @@
     },
     "K",
     {
-      "x": 0.25
+      "x": 0.25,
+      "a": 5,
+      "t": "#15283f\n#265ea5",
+      "f2": 3
     },
-    "H",
+    "H\n←",
     {
       "x": 0.25
     },
-    ",",
+    ",\n↓",
     {
       "x": 0.25
     },
-    ".",
+    ".\n↑",
     {
       "x": 0.25
     },
-    "/"
+    "/\n→"
   ],
   [
     {
       "y": 0.55,
       "x": 3.125,
-      "f": 3,
-      "f2": 3
+      "a": 7,
+      "t": "#15283f",
+      "f": 3
     },
     "Esc",
     {

@@ -10,7 +10,7 @@ Download [keymap.json](./keymap.json) and open it in [Keyboard Layout Editor](ht
 
 The diagram shows the 36-key Zen. All four boards use the same 30 typing positions. On Planck and Equals, skip the two middle lighting columns when reading the diagram.
 
-- Hold a home-row modifier or a layer thumb key for 200 ms to use its lower legend. The top and bottom letter rows have no hold actions on Base.
+- Hold a home-row modifier or a layer thumb key for 200 ms to use its lower legend.
 - All 28 symbol combos work only on Base. Press both keys within 40 ms.
 - Bind Right Control to push-to-talk in your dictation app. On Zen, Planck and Equals, the Voice thumb sends Right Control on Base and forward Delete on NAV and NUM.
 - Hold Space for NAV. Use Q, W, F, P or B for ⌘1–5, and comma or period for volume down or up. Add Option and Shift for finer volume adjustments on macOS.
@@ -34,6 +34,7 @@ Hold Space and Backspace in either order for SYS. Press X or C to lower or raise
 
 ## Board differences
 
+- **Zen trial** adds 200 ms holds on Base. Hold `Q W F P B` for `1 2 3 4 5`, `J L U Y '` for `6 7 8 9 0`, or `H , . /` for `← ↓ ↑ →`. Tap for the usual letters and punctuation. These extra holds apply only to Zen.
 - **Sweep** has four thumbs. Double-tap Tab for Escape or Enter for forward Delete. Hold Enter for voice. Allow about 370 ms before speaking because the 170 ms double-tap window comes before the 200 ms hold. NUM + B also sends forward Delete.
 - **Zen and Sweep** use SYS + Q, W, F, P or B to select Bluetooth profiles 1–5. Hold Z on SYS for two seconds to forget the selected profile's pairing.
 - **Planck and Equals** leave those five profile keys blank. Hold Z on SYS for two seconds to enter the bootloader for flashing. The center columns adjust keyboard hue, saturation and brightness on Base. The lighting toggle and mode keys stay at the bottom corners on Planck and the bottom center on Equals.
