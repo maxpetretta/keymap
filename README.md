@@ -34,6 +34,7 @@ Hold Space and Backspace in either order for SYS. Press X or C to lower or raise
 
 ## Board differences
 
+- **Zen Backspace** repeats on Base and NAV. Tap Backspace, then hold it again within 200 ms of the first press. Release to stop. A single hold still opens NUM, even with Shift and Option down. If you just tapped Backspace, wait 200 ms before holding it for NUM or SYS.
 - **Zen trial** adds 200 ms holds on Base. Hold `Q W F P B` for `1 2 3 4 5`, `J L U Y '` for `6 7 8 9 0`, or `H , . /` for `← ↓ ↑ →`. Tap for the usual letters and punctuation. These extra holds apply only to Zen.
 - **Sweep** has four thumbs. Double-tap Tab for Escape or Enter for forward Delete. Hold Enter for voice. Allow about 370 ms before speaking because the 170 ms double-tap window comes before the 200 ms hold. NUM + B also sends forward Delete.
 - **Zen and Sweep** use SYS + Q, W, F, P or B to select Bluetooth profiles 1–5. Hold Z on SYS for two seconds to forget the selected profile's pairing.
