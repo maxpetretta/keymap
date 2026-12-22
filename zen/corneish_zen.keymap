@@ -1,6 +1,5 @@
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
-#include <dt-bindings/zmk/modifiers.h>
 #include <dt-bindings/zmk/bt.h>
 
 // LAYERS
@@ -54,12 +53,14 @@
     };
 
     behaviors {
-      // With Shift already down, let the host repeat Backspace instead of entering NUM.
-      shift_bspc: shift_backspace {
-        compatible = "zmk,behavior-mod-morph";
-        #binding-cells = <0>;
-        bindings = <&lt NUM BSPC>, <&kp BSPC>;
-        mods = <(MOD_LSFT | MOD_RSFT)>;
+      // Tap then hold to repeat Backspace. Keep quick-tap off for Space/NAV.
+      bspc_lt: backspace_layer_tap {
+        compatible = "zmk,behavior-hold-tap";
+        #binding-cells = <2>;
+        tapping-term-ms = <200>;
+        quick-tap-ms = <200>;
+        flavor = "tap-preferred";
+        bindings = <&mo>, <&kp>;
       };
 
       zen_ht: zen_hold_tap {
@@ -139,7 +140,7 @@
           &zen_ht N1 Q    &zen_ht N2 W    &zen_ht N3 F   &zen_ht N4 P   &zen_ht N5 B    &zen_ht N6 J &zen_ht N7 L   &zen_ht N8 U       &zen_ht N9 Y    &zen_ht N0 SQT
           &zen_ht LSHFT A &zen_ht LCTRL R &zen_ht LALT S &zen_ht LGUI T &kp G           &kp M        &zen_ht LGUI N &zen_ht LALT E     &zen_ht LCTRL I &zen_ht LSHFT O
           &kp Z           &kp X           &kp C          &kp D          &kp V           &kp K        &zen_ht LEFT H &zen_ht DOWN COMMA &zen_ht UP DOT  &zen_ht RIGHT FSLH
-                                          &kp ESC        &lt NAV SPACE  &kp TAB         &kp RET      &shift_bspc    &kp RCTRL
+                                          &kp ESC        &lt NAV SPACE  &kp TAB         &kp RET      &bspc_lt NUM BSPC &kp RCTRL
         >;
       };
 
@@ -149,7 +150,7 @@
           &kp LG(N1) &kp LG(N2) &kp LG(N3) &kp LG(N4) &kp LG(N5)     &caps_word &kp HOME   &kp PG_DN    &kp PG_UP    &kp END
           &kp LSHFT  &kp LCTRL  &kp LALT   &kp LGUI   &kp U_CLIP     &kp U_SHOT &kp LEFT   &kp DOWN     &kp UP       &kp RIGHT
           &kp U_UNDO &kp U_CUT  &kp U_COPY &kp U_PSTE &kp U_REDO     &kp C_PP   &kp C_PREV &kp C_VOL_DN &kp C_VOL_UP &kp C_NEXT
-                                &kp ESC    &none      &kp TAB        &kp RET    &shift_bspc &kp DEL
+                                &kp ESC    &none      &kp TAB        &kp RET    &bspc_lt NUM BSPC &kp DEL
         >;
       };
 
